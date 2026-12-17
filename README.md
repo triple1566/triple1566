@@ -1,16 +1,80 @@
-## Hi there 👋
+# Hey, I'm Leo 👋
 
-<!--
-**triple1566/triple1566** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Engineering · Backend Systems · Distributed Computing**
 
-Here are some ideas to get you started:
+Building intelligent systems, optimizing AI inference, and engineering reliable backend infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Honours BSc in Computer Science @ University of Toronto  
+📍 Toronto, Canada
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://leojeongportfolio.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leoj1566/)
+
+---
+
+## Engineering Experience
+
+### AI Engineering & Infrastructure
+- Production OCR and intelligent document processing pipelines
+- AI inference optimization and local/cloud model deployment
+- Agentic AI, MCP servers, and enterprise workflow orchestration
+- Retrieval-augmented generation and semantic search
+
+### Backend & Systems Engineering
+- Multi-tenant authentication and security infrastructure
+- API performance optimization and session management
+- High-availability databases and automated failover
+- Real-time communication and concurrent network programming
+
+---
+
+## Tech Stack
+
+**Languages**
+
+[![Languages](https://skillicons.dev/icons?i=python,go,cpp,c,ts,js,java)](https://skillicons.dev)
+
+**AI & Machine Learning**
+
+[![AI](https://skillicons.dev/icons?i=pytorch,sklearn)](https://skillicons.dev)
+
+`Qwen` `Google Document AI` `MCP` `RAG` `Qdrant` `NumPy`
+
+**Backend & Web**
+
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,flask,react,postgres,mysql,redis)](https://skillicons.dev)
+
+**Infrastructure & Developer Tools**
+
+[![Infrastructure](https://skillicons.dev/icons?i=linux,docker,gcp,azure,nginx,git,postman)](https://skillicons.dev)
+
+---
+
+## Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [OpenClaw Odoo Agent](https://github.com/triple1566/Openclaw-Odoo-Agent-Demo) | Agent-driven ERP workflow automation | Agentic AI, Odoo, Python |
+| [arXiv Research Recommender](https://github.com/triple1566/arXiv_Recommender_RAG) | Semantic retrieval across 200K+ research papers | RAG, Qdrant, Flask |
+| [RBF Image Denoiser](https://github.com/triple1566/RBF_Image_Denoiser) | Machine learning-based image restoration | Python, NumPy, RBF |
+| [Polynomial Regression](https://github.com/triple1566/Polynomial_Regression_Algorithm) | Machine learning algorithms implemented from scratch | Python, NumPy |
+| Collaborative Canvas | Real-time multi-client pixel synchronization | WebTransport, React, TypeScript |
+
+---
+
+## Engineering Interests
+
+- Distributed LLM inference & high-throughput model serving
+- KV cache optimization & hardware-aware inference
+- Scalable AI infrastructure & agent orchestration
+- Distributed systems & performance-critical computing
+
+---
+
+<div align="center">
+
+### Building at the intersection of AI and systems engineering.
+
+[Portfolio](https://leojeongportfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/leoj1566/)
+
+</div>
