@@ -9,7 +9,7 @@ Building intelligent systems, optimizing AI inference, and engineering reliable 
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://leojeongportfolio.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leoj1566/)
-[![Resume](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leoj1566/](https://go.fliplink.me/view/6DC6633D-9D26-4573-B27E-301C378885B8)
+[![Resume]]([https://www.linkedin.com/in/leoj1566/](https://go.fliplink.me/view/6DC6633D-9D26-4573-B27E-301C378885B8))
 ---
 
 ## Engineering Experience
