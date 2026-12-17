@@ -1,4 +1,4 @@
-# Hey, I'm Leo 👋
+# Hey, I'm Leo 🧀
 
 **AI Engineering · Backend Systems · Distributed Computing**
 
