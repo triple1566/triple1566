@@ -54,7 +54,7 @@ Building intelligent systems, optimizing AI inference, and engineering reliable 
 
 | Project | Description | Technologies |
 |---|---|---|
-| [OpenClaw Odoo Agent](https://github.com/triple1566/Openclaw-Odoo-Agent-Demo) | Agent-driven ERP workflow automation | Agentic AI, Odoo, Python |
+| [OpenClaw Odoo Agent (Intern Project)] | Agent-driven ERP workflow automation | Agentic AI, Odoo, Python |
 | [arXiv Research Recommender](https://github.com/triple1566/arXiv_Recommender_RAG) | Semantic retrieval across 200K+ research papers | RAG, Qdrant, Flask |
 | [RBF Image Denoiser](https://github.com/triple1566/RBF_Image_Denoiser) | Machine learning-based image restoration | Python, NumPy, RBF |
 | [Polynomial Regression](https://github.com/triple1566/Polynomial_Regression_Algorithm) | Machine learning algorithms implemented from scratch | Python, NumPy |
